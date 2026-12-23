@@ -1,3 +1,5 @@
+<img src="SheetSlicer/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="96" alt="Sheet Slicer app icon">
+
 # Sheet Slicer
 
 A small iPhone and iPad tool for cutting individual assets out of a hand-drawn sheet.
@@ -24,6 +26,12 @@ The export is the part of the sheet under the template, at the sheet's own resol
 ## Building
 
 Open `SheetSlicer.xcodeproj` in Xcode 16 or later and run the `SheetSlicer` scheme. The app targets iOS 17 and has no dependencies. To run on a device, set your own team under Signing & Capabilities.
+
+The app icon is drawn by a script, so it can be regenerated after a tweak:
+
+```bash
+swift scripts/make-app-icon.swift SheetSlicer/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+```
 
 ## Code
 
